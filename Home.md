@@ -6,6 +6,8 @@ GRIP, a nice computer vision tool: https://github.com/WPIRoboticsProjects/GRIP
 
 Find the yellow square! https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-yellow-square!
 
+Learning Java, a project that you can git clone and solve on your own (exercises are in App.java): https://github.com/cpdupuis/LearningJavaProject
+
 GRIP tutorials:
 https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-yellow-square!
 https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-Aerial-Assist-Goals

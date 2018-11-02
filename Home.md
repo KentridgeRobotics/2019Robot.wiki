@@ -4,6 +4,8 @@ Useful links for learning:
 
 GRIP, a nice computer vision tool: https://github.com/WPIRoboticsProjects/GRIP
 
+Find the yellow square! https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-yellow-square!
+
 GRIP tutorials:
 https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-yellow-square!
 https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-Aerial-Assist-Goals

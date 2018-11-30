@@ -2,6 +2,10 @@ Welcome to the 2019Robot wiki!
 
 Useful links for learning:
 
+Info on Slamtec LIDAR: http://www.slamtec.com/en/support#rplidar-a2
+
+Info on Pixy2 camera: https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:start
+
 GRIP, a nice computer vision tool: https://github.com/WPIRoboticsProjects/GRIP
 
 Find the yellow square! https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-yellow-square!

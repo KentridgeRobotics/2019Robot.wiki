@@ -18,3 +18,7 @@ https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-Aerial-Assis
 http://wpilib.screenstepslive.com/s/currentCS/m/vision/l/481750-processing-images-from-the-2016-frc-game
 
 GRIP Code Generation - Java, C++, Python: https://github.com/WPIRoboticsProjects/GRIP-code-generation
+
+Learning from other teams:
+
+Tahoma's training for a path following robot: https://gitlab.com/tahoma-robotics/training-path-following

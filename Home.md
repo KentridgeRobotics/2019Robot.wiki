@@ -22,5 +22,7 @@ GRIP Code Generation - Java, C++, Python: https://github.com/WPIRoboticsProjects
 Learning from other teams:
 
 Tahoma's training for a path following robot: 
+
 Instructions: https://gitlab.com/tahoma-robotics/training-path-following/wikis/home
+
 Code: https://gitlab.com/tahoma-robotics/training-path-following

@@ -1,6 +1,16 @@
 Welcome to the 2019Robot wiki!
 
-Useful links for learning:
+# Useful links for learning
+
+## Learn Java and robotics programming
+
+Learning Java, a project that you can git clone and solve on your own (exercises are in App.java): https://github.com/cpdupuis/LearningJavaProject
+
+Lunar Lander is a game that you can try and then make an autonomous mode:
+https://github.com/cpdupuis/LunarLander
+
+
+# Sensor documentation
 
 Info on Slamtec LIDAR: http://www.slamtec.com/en/support#rplidar-a2
 
@@ -10,7 +20,6 @@ GRIP, a nice computer vision tool: https://github.com/WPIRoboticsProjects/GRIP
 
 Find the yellow square! https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-yellow-square!
 
-Learning Java, a project that you can git clone and solve on your own (exercises are in App.java): https://github.com/cpdupuis/LearningJavaProject
 
 GRIP tutorials:
 https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-yellow-square!

@@ -9,6 +9,10 @@ Learning Java, a project that you can git clone and solve on your own (exercises
 Lunar Lander is a game that you can try and then make an autonomous mode:
 https://github.com/cpdupuis/LunarLander
 
+# FRC programming documentation
+
+http://wpilib.screenstepslive.com/s/currentCS/m/java
+
 
 # Sensor documentation
 

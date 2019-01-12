@@ -46,3 +46,4 @@ https://phoenix-documentation.readthedocs.io/en/latest/index.html
 
 # TaloxSRX docs
 http://www.ctr-electronics.com/control-system/talon-srx.html#product_tabs_technical_resources
+http://www.ctr-electronics.com/downloads/api/java/html/classcom_1_1ctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_w_p_i___talon_s_r_x.html

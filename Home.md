@@ -39,3 +39,8 @@ Tahoma's training for a path following robot:
 Instructions: https://gitlab.com/tahoma-robotics/training-path-following/wikis/home
 
 Code: https://gitlab.com/tahoma-robotics/training-path-following
+
+# CAN config
+
+https://phoenix-documentation.readthedocs.io/en/latest/index.html
+

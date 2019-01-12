@@ -44,3 +44,5 @@ Code: https://gitlab.com/tahoma-robotics/training-path-following
 
 https://phoenix-documentation.readthedocs.io/en/latest/index.html
 
+# TaloxSRX docs
+http://www.ctr-electronics.com/control-system/talon-srx.html#product_tabs_technical_resources

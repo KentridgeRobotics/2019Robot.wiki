@@ -40,10 +40,15 @@ Instructions: https://gitlab.com/tahoma-robotics/training-path-following/wikis/h
 
 Code: https://gitlab.com/tahoma-robotics/training-path-following
 
-# CAN config
+## CAN config
 
 https://phoenix-documentation.readthedocs.io/en/latest/index.html
 
-# TaloxSRX docs
+## TaloxSRX docs
 http://www.ctr-electronics.com/control-system/talon-srx.html#product_tabs_technical_resources
 http://www.ctr-electronics.com/downloads/api/java/html/classcom_1_1ctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_w_p_i___talon_s_r_x.html
+
+
+## SparkMAX docs
+
+http://www.revrobotics.com/sparkmax-software/

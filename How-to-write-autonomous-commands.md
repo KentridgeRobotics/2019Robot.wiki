@@ -22,3 +22,7 @@ Now you write a Command for each step. A Command is a class that contains severa
 
 And if your idea is broken down into multiple steps? Then you write one Command for each step, and a CommandGroup to put together the sequence of steps into a single action.
 
+| Method        | What it does  | Examples  |
+| ------------- |:-------------:| -----:|
+| initialize    | figure out what you're going to do | startHeading = gyro.getHeading(), startTime = System.currentTimeMillis() |
+| execute      | make the motors run and figure out if you're done yet      | sparkMax.set(1.0), if (startHeading + 180.0 > gyro.getHeading() |

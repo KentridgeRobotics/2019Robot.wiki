@@ -2,12 +2,25 @@
 
 Drive the robot using the two joysticks on the primary Xbox controller. Use one of the buttons as a "turbo" control, to make the robot go faster.
 
-Status: Done? Needs testing.
+# Elevator up/down a level
+
+Send the robot up or down to the next level, where a level is 1st hatch cover, 1st ball chute, 2nd hatch cover, etc.
 
 # Climb to 3rd level of hab
 
-Do these things in order:
-1. 
+Do these things in order (as ClimbCommandGroup):
+
+1. Set all drive and buttlifter motors to Brake Mode
+2. Lift the grabber into climbing position
+3. Drive to wall
+4. Climb to the correct height with the buttlifter and elevator motors. Use gyroscope to tell how to adjust speed of motors so that robot stays level.
+5. Use the buttlifter roller to drive forward until it touches the wall
+6. Lift up buttlifter
+7. Drive forward a bit
+
+# Grab a ball
+
+Until we have the ball, use the Pixy cam to find the biggest ball in the image and turn to face the ball. If it is close enough (big enough), activate the grabbers to grab the ball. Otherwise, move towards the ball.
 
 # Manual driving straight
 
@@ -15,3 +28,31 @@ Use the gyroscope to help the robot drive in a straight line when the left/right
 
 Status: Not done (can use most of code from DriveToWall.java)
 
+# Drive to rocket port
+
+Can be used when the robot is "almost" on the tape line. Robot drives forward slowly. Use the downward-facing Pixy camera to detect the tape line in front of the port and stop when we're over it. Turn to align with the tape. Drive forward until the sonar reports our distance to be close enough.
+
+# Grab a hatch cover
+
+???
+
+# Place a ball
+
+Assumes elevator and robot are in the right location. Open the grabber arms and shoot the ball forward.
+
+# Place a hatch cover
+
+???
+
+# Climb down off high hab level
+
+If we want to start on the highest level of the hab, we need to do this:
+
+1. Put drive motors in brake mode
+2. Lower the grabber into rolling position
+3. Back up until the buttlifter is hanging off the edge
+4. Lower the buttlifter
+5. Back up buttlifter until all wheels are off the hab
+6. Lower elevator and buttlifter, using gyroscope to stay level
+7. Back away until clear of the hab
+8. Lower the elevator

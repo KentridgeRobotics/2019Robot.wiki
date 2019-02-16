@@ -21,6 +21,19 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 
 Need to use TalonSRX instead of SparkMax.
 
+# CAN assignments
+
+- left motor: 8 (SparkMax)
+- right motor: 9 (SparkMax)
+- buttlifter rollers: 3 (TalonSRX + encoder)
+- buttlifter: 4 (TalonSRX + encoder)
+- elevator left: 6 (SparkMax)
+- elevator right: 7 (SparkMax)
+- grabber tilt: 5 (TalonSRX)
+- grabber open/close: 10 (TalonSRX)
+- gripper left belt: 1 (TalonSRX)
+- gripper right belt: 2 (TalonSRX)
+
 # Climb to 3rd level of hab
 
 Do these things in order (as ClimbCommandGroup):

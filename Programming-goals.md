@@ -6,6 +6,13 @@ Drive the robot using the two joysticks on the primary Xbox controller. Use one 
 
 Get control requirements from Katie, and set up the button/joystick assignments accordingly.
 
+- Push the ball away: left trigger
+- Pull the ball in: right trigger
+- Elevator up: B
+- Elevator down: A
+- Open grabber: left bumper
+- Close grabber: right bumper
+
 # Elevator up/down a level
 
 Send the robot up or down to the next level, where a level is 1st hatch cover, 1st ball chute, 2nd hatch cover, etc.

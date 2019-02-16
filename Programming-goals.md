@@ -17,6 +17,10 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - Open grabber: left bumper
 - Close grabber: right bumper
 
+# Elevator Subsystems
+
+Need to use TalonSRX instead of SparkMax.
+
 # Climb to 3rd level of hab
 
 Do these things in order (as ClimbCommandGroup):

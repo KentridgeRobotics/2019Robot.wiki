@@ -17,10 +17,6 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - Open grabber: left bumper
 - Close grabber: right bumper
 
-# Elevator Subsystems
-
-Need to use TalonSRX instead of SparkMax.
-
 # CAN assignments
 
 - left motor: 8 (SparkMax)

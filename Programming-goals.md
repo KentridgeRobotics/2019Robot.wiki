@@ -1,7 +1,10 @@
 # Manual driving controls
 
-Drive the robot using the two joysticks on the primary Xbox controller. Use one of the buttons as a "turbo" control, to make the robot go faster.
+Drive the robot using the two joysticks on the primary Xbox controller. Use one of the buttons as a "turbo" control, to make the robot go faster. Use the Neos for driving.
 
+# Manual grabber controls
+
+Ver
 # Elevator up/down a level
 
 Send the robot up or down to the next level, where a level is 1st hatch cover, 1st ball chute, 2nd hatch cover, etc.

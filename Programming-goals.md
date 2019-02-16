@@ -2,6 +2,10 @@
 
 Drive the robot using the two joysticks on the primary Xbox controller. Use one of the buttons as a "turbo" control, to make the robot go faster. Use the Neos for driving.
 
+# Manual driving straight
+
+Use the gyroscope to help the robot drive in a straight line when the left/right joystick is close enough to the center.
+
 # Manual grabber/elevator controls
 
 Get control requirements from Katie, and set up the button/joystick assignments accordingly.
@@ -12,10 +16,6 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - Elevator down: A
 - Open grabber: left bumper
 - Close grabber: right bumper
-
-# Elevator up/down a level
-
-Send the robot up or down to the next level, where a level is 1st hatch cover, 1st ball chute, 2nd hatch cover, etc.
 
 # Climb to 3rd level of hab
 
@@ -29,15 +29,27 @@ Do these things in order (as ClimbCommandGroup):
 6. Lift up buttlifter
 7. Drive forward a bit
 
+# Climb down off high hab level
+
+If we want to start on the highest level of the hab, we need to do this:
+
+1. Put drive motors in brake mode
+2. Lower the grabber into rolling position
+3. Back up until the buttlifter is hanging off the edge
+4. Lower the buttlifter
+5. Back up buttlifter until all wheels are off the hab
+6. Lower elevator and buttlifter, using gyroscope to stay level
+7. Back away until clear of the hab
+8. Lower the elevator
+
+# Elevator up/down a level
+
+Send the robot up or down to the next level, where a level is 1st hatch cover, 1st ball chute, 2nd hatch cover, etc.
+
 # Grab a ball
 
 Until we have the ball, use the Pixy cam to find the biggest ball in the image and turn to face the ball. If it is close enough (big enough), activate the grabbers to grab the ball. Otherwise, move towards the ball.
 
-# Manual driving straight
-
-Use the gyroscope to help the robot drive in a straight line when the left/right joystick is close enough to the center.
-
-Status: Not done (can use most of code from DriveToWall.java)
 
 # Drive to rocket port
 
@@ -55,15 +67,3 @@ Assumes elevator and robot are in the right location. Open the grabber arms and 
 
 ???
 
-# Climb down off high hab level
-
-If we want to start on the highest level of the hab, we need to do this:
-
-1. Put drive motors in brake mode
-2. Lower the grabber into rolling position
-3. Back up until the buttlifter is hanging off the edge
-4. Lower the buttlifter
-5. Back up buttlifter until all wheels are off the hab
-6. Lower elevator and buttlifter, using gyroscope to stay level
-7. Back away until clear of the hab
-8. Lower the elevator

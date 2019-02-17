@@ -1,12 +1,12 @@
-# Manual driving controls
+# Manual driving controls: DONE
 
 Drive the robot using the two joysticks on the primary Xbox controller. Use one of the buttons as a "turbo" control, to make the robot go faster. Use the Neos for driving.
 
-# Manual driving straight
+# Manual driving straight: DONE
 
 Use the gyroscope to help the robot drive in a straight line when the left/right joystick is close enough to the center.
 
-# Manual grabber/elevator controls
+# Manual grabber/elevator controls: DONE
 
 Get control requirements from Katie, and set up the button/joystick assignments accordingly.
 

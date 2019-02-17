@@ -34,6 +34,9 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 # Drive to rocket port
 Can be used when the robot is "almost" on the tape line. Robot drives forward slowly. Use the downward-facing Pixy camera to detect the tape line in front of the port and stop when we're over it. Turn to align with the tape. Drive forward until the sonar reports our distance to be close enough.
 
+Link to Josh's Pixy Cam API: https://github.com/PseudoResonance/Pixy2JavaAPI/blob/master/src/main/java/io/github/pseudoresonance/pixy2api/Pixy2Line.java
+
+
 1. Get the number of degrees we need to turn. (Eventually this will come from the Pixy camera, but use a method that returns a constant value like 90 degrees for now.)
 2. Get the current heading from the gyroscope 
 3. The target heading is the current heading plus degrees to turn

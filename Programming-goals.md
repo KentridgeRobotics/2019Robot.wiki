@@ -30,6 +30,15 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - gripper left belt: 1 (TalonSRX)
 - gripper right belt: 2 (TalonSRX)
 
+
+# Drive to rocket port
+Can be used when the robot is "almost" on the tape line. Robot drives forward slowly. Use the downward-facing Pixy camera to detect the tape line in front of the port and stop when we're over it. Turn to align with the tape. Drive forward until the sonar reports our distance to be close enough.
+
+1. Get the number of degrees we need to turn. (Eventually this will come from the Pixy camera, but use a method that returns a constant value like 90 degrees for now.)
+2. Get the current heading from the gyroscope 
+3. The target heading is the current heading plus degrees to turn
+4. In execute(), check to see if we have turned to be "close enough" to target heading. If we are close enough, command is done. Otherwise, turn the robot in the appropriate direction.
+
 # Climb to 3rd level of hab
 
 Do these things in order (as ClimbCommandGroup):
@@ -63,10 +72,6 @@ Send the robot up or down to the next level, where a level is 1st hatch cover, 1
 
 Until we have the ball, use the Pixy cam to find the biggest ball in the image and turn to face the ball. If it is close enough (big enough), activate the grabbers to grab the ball. Otherwise, move towards the ball.
 
-
-# Drive to rocket port
-
-Can be used when the robot is "almost" on the tape line. Robot drives forward slowly. Use the downward-facing Pixy camera to detect the tape line in front of the port and stop when we're over it. Turn to align with the tape. Drive forward until the sonar reports our distance to be close enough.
 
 # Grab a hatch cover
 

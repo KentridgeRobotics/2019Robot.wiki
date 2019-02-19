@@ -31,7 +31,7 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - gripper right belt: 2 (TalonSRX)
 
 
-# Drive to rocket port
+# Drive to rocket port - Tune/Calibrate
 Can be used when the robot is "almost" on the tape line. Robot drives forward slowly. Use the downward-facing Pixy camera to detect the tape line in front of the port and stop when we're over it. Turn to align with the tape. Drive forward until the sonar reports our distance to be close enough.
 
 Link to Josh's Pixy Cam API: https://github.com/PseudoResonance/Pixy2JavaAPI/blob/master/src/main/java/io/github/pseudoresonance/pixy2api/Pixy2Line.java
@@ -42,7 +42,7 @@ Link to Josh's Pixy Cam API: https://github.com/PseudoResonance/Pixy2JavaAPI/blo
 3. The target heading is the current heading plus degrees to turn
 4. In execute(), check to see if we have turned to be "close enough" to target heading. If we are close enough, command is done. Otherwise, turn the robot in the appropriate direction.
 
-# Climb to 3rd level of hab
+# Climb to 3rd level of hab - Tune/Calibrate
 
 Do these things in order (as ClimbCommandGroup):
 
@@ -54,7 +54,7 @@ Do these things in order (as ClimbCommandGroup):
 6. Lift up buttlifter
 7. Drive forward a bit
 
-# Climb down off high hab level
+# Climb down off high hab level - Tune/Calibrate
 
 If we want to start on the highest level of the hab, we need to do this:
 
@@ -80,9 +80,6 @@ Until we have the ball, use the Pixy cam to find the biggest ball in the image a
 
 ???
 
-# Place a ball
-
-Assumes elevator and robot are in the right location. Open the grabber arms and shoot the ball forward.
 
 # Place a hatch cover
 

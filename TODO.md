@@ -7,3 +7,10 @@ There is an IR sensor on the left and right bumper. Update code to support 2 sen
 ## Make 2 instances of HCSR04 class for left/right
 There is one of these sensors on each side. Make 2 instances, and be able to ask for left or right sensor.
 
+## Check Digital and Analog input assignments!
+
+	// DIO 0-3 are HCSR04 ultrasonic distance sensors
+	// DIO 4 is grabber limit switch
+	// Analog 0 and 1 are left and right IR distance sensors
+
+

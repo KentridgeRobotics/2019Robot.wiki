@@ -15,4 +15,12 @@ There is one of these sensors on each side. Make 2 instances, and be able to ask
 	// DIO 4 is grabber limit switch
 	// Analog 0 and 1 are left and right IR distance sensors
 
+Sample code for reading limit switch input
+```DigitalInput dIn = new DigitalInput(Mappings.grabberLimitSwitch);
+if (dIn.get())
+	// Switch High
+else
+	// Switch Low
+```
+
 

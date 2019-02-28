@@ -17,8 +17,8 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - Brake: A button
 - Rollers forward: bumper left
 - Rollers backward: bumper right
-- Buttlifter up: menu
-- Buttlifter down: view
+- Buttlifter up: trigger right
+- Buttlifter down: trigger left
 - AUTONOMOUS: NavRocketPortCommandGroup: POV Left
 - AUTONOMOUS: ClimbDownCmdGroup: POV Down
 - AUTONOMOUS: ClimbCommandGroup: POV Up
@@ -31,8 +31,8 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - Close grabber: right bumper
 - Tilt up grabber: Y
 - Tilt down grabber: X
-- Elevator up: menu
-- Elevator down: view
+- Elevator up: trigger right
+- Elevator down: trigger left
 - AUTONOMOUS: Elevator Up command: POV up
 - AUTONOMOUS: Elevator Down command: POV down
 

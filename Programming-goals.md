@@ -15,8 +15,8 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - right stick: left/right
 - Turbo: B button
 - Brake: A button
-- Rollers forward: bumper left
-- Rollers backward: bumper right
+- Rollers forward: bumper right
+- Rollers backward: bumper left
 - Buttlifter up: trigger right
 - Buttlifter down: trigger left
 - AUTONOMOUS: NavRocketPortCommandGroup: POV Left

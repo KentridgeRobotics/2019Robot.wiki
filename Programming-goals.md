@@ -10,12 +10,26 @@ Use the gyroscope to help the robot drive in a straight line when the left/right
 
 Get control requirements from Katie, and set up the button/joystick assignments accordingly.
 
-- Push the ball away: left trigger
-- Pull the ball in: right trigger
-- Elevator up: B
-- Elevator down: A
+## Driver controls
+- left stick: forward/reverse
+- right stick: left/right
+- Turbo: B button
+- Brake: A button
+- Rollers forward: bumper left
+- Rollers backward: bumper right
+- Buttlifter up: menu
+- Buttlifter down: view
+
+
+## Gunner controls
+- Gripper push the ball away: B
+- Gripper pull the ball in: A
 - Open grabber: left bumper
 - Close grabber: right bumper
+- Tilt up grabber: Y
+- Tilt down grabber: X
+- Elevator up: menu
+- Elevator down: view
 
 # CAN assignments
 

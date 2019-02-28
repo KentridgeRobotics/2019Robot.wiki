@@ -19,6 +19,9 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - Rollers backward: bumper right
 - Buttlifter up: menu
 - Buttlifter down: view
+- AUTONOMOUS: NavRocketPortCommandGroup: POV Left
+- AUTONOMOUS: ClimbDownCmdGroup: POV Down
+- AUTONOMOUS: ClimbCommandGroup: POV Up
 
 
 ## Gunner controls
@@ -30,6 +33,9 @@ Get control requirements from Katie, and set up the button/joystick assignments 
 - Tilt down grabber: X
 - Elevator up: menu
 - Elevator down: view
+- AUTONOMOUS: Elevator Up command: POV up
+- AUTONOMOUS: Elevator Down command: POV down
+
 
 # CAN assignments
 

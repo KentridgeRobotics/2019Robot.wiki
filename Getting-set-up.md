@@ -1,6 +1,6 @@
 ## Install Java
 
-jdk.java.net/11/
+https://jdk.java.net/11/
 
 ## Install Visual Studio Code
 

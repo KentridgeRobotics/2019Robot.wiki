@@ -11,4 +11,4 @@
 9. Test ultrasonic/IR sensors to ensure working order
 10. Remount ultrasonic/IR sensors with more secure mounting
 11. Butt Lifter PID tuning through SmartDashboard - IF USING PID, REMOVE ALL MANUAL CONTROL CODE IN `runIteration()` METHOD! Otherwise, robot will fall as soon as PID gets close
-12. Will remap driver's controls for better efficiency.
+12. Will remap driver's controls for better efficiency. -NL
